@@ -1,0 +1,37 @@
+# Netlify deployment configuration for Vision Educational Consultancy (Delhi)
+# Connects directly to https://github.com/sanchitaadi/education.git
+
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # Skip Netlify Next.js SSR adapter because this project uses static export (output: "export")
+  NETLIFY_NEXT_PLUGIN_SKIP = "true"
+  # Optional: point to your cPanel PHP backend once live (e.g., https://api.yourdomain.com/api/v1)
+  NEXT_PUBLIC_API_URL = "/api/v1"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404

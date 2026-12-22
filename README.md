@@ -35,6 +35,16 @@ Switch seamlessly between all four designs using the floating bottom-right **Des
 
 ---
 
+## Deploy Live on Netlify (1-Click From GitHub)
+This repository includes a pre-configured [`netlify.toml`](./netlify.toml) (`base = "frontend"`, `command = "npm run build"`, `publish = "out"`):
+
+1. Open [app.netlify.com](https://app.netlify.com/) → **Add new site** → **Import an existing project** → **GitHub**.
+2. Select **`sanchitaadi/education`** (branch: `main`).
+3. Leave build settings at the auto-detected `netlify.toml` defaults and click **Deploy site**.
+4. *(Optional)* Once your PHP/MySQL backend is live on cPanel, set `NEXT_PUBLIC_API_URL=https://yourdomain.com/api/v1` in **Netlify → Site configuration → Environment variables** to connect Netlify forms & Admin CMS directly to cPanel MySQL.
+
+---
+
 ## Local Development & cPanel Packaging
 ```powershell
 # 1. Run frontend locally (http://localhost:3006)
