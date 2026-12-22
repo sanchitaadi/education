@@ -21,7 +21,8 @@ export const NAV_LINKS = [
   { label: 'Courses', href: '/courses' },
   { label: 'Colleges', href: '/colleges' },
   { label: 'Career Test', href: '/career-assessment' },
-  { label: 'Exam Updates', href: '/blog' },
+  { label: 'Hygiene', href: '/cleanliness-hygiene' },
+  { label: 'Updates', href: '/blog' },
   { label: 'Contact', href: '/contact' },
 ] as const;
 

@@ -22,6 +22,7 @@ Switch seamlessly between all four designs using the floating bottom-right **Des
 - **Courses & Admissions (`/courses`)** — Filterable across Medical, Engineering, Management, BBA/BCA, Law, Education, and Study Abroad with eligibility, entrance exams, duration, and career options.
 - **Colleges Directory (`/colleges`)** — Searchable reference directory filterable by course and city with clear informational disclaimer.
 - **Career Assessment (`/career-assessment`)** — 18-question animated Interests & Aptitude self-check (explicitly labeled an *indicative self-check, not a certified psychometric test*), 6-axis SVG radar chart, Top 3 suggested streams, and counsellor booking form.
+- **Cleanliness & Hygiene (`/cleanliness-hygiene`)** — "Clean & Educated India" institutional division covering floor care machines, color-coded microfiber tools, campus washroom hygiene, 5-zone facility protocol, and bulk/institutional quote form.
 - **Blog & Exam Updates (`/blog`)** — Searchable guides with accessible article reader modal.
 - **Contact (`/contact`)** — Click-to-call (`011-22756439`, `+91-9810441183`, `+91-9891607171`), WhatsApp button, embedded Mayur Vihar Phase 1 map, and validated enquiry form with honeypot, timing check, consent, and mandatory under-18 parent consent.
 - **Staff Admin Panel (`/admin`)** — Password-protected HS256 JWT dashboard to view Enquiries & Career Quiz leads, update status, export CSV, and Create/Edit/Delete Courses, Colleges, and Blog articles.

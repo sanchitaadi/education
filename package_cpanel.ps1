@@ -32,6 +32,7 @@ $RequiredRoutes = @(
     "courses\index.html",
     "colleges\index.html",
     "career-assessment\index.html",
+    "cleanliness-hygiene\index.html",
     "blog\index.html",
     "contact\index.html",
     "admin\index.html",

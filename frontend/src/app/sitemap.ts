@@ -5,7 +5,17 @@ export const dynamic = 'force-static';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = CONTACT_INFO.websiteUrl;
-  const routes = ['', '/about', '/courses', '/colleges', '/career-assessment', '/blog', '/contact'];
+  const routes = [
+    '',
+    '/about',
+    '/courses',
+    '/colleges',
+    '/career-assessment',
+    '/cleanliness-hygiene',
+    '/blog',
+    '/contact',
+    '/designs',
+  ];
   const now = new Date();
 
   return routes.map((route) => ({

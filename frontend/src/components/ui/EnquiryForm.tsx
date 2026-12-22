@@ -245,6 +245,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
             <option>Class 12 Student</option>
             <option>Graduate / Postgraduate Aspirant</option>
             <option>Parent / Legal Guardian</option>
+            <option>Institution / Facility Procurement</option>
           </select>
         </div>
       </div>
@@ -266,6 +267,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
           <option>Law & Education Courses</option>
           <option>Study Abroad Advisory</option>
           <option>Review Career Assessment Results</option>
+          <option>Cleanliness &amp; Hygiene — Institutional Supply</option>
         </select>
       </div>
 
