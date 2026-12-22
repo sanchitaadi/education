@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Next.js build & static output
+frontend/.next/
+frontend/out/
+frontend/*.tsbuildinfo
+
+# cPanel build staging (rebuilt anytime via package_cpanel.ps1)
+dist_cpanel/
+
+# Environment secrets (NEVER commit live DB/JWT credentials)
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.local
+backend/.env
+backend/api/.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
